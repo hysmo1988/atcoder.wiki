@@ -1,4 +1,9 @@
-# 数学問題
+# アルゴリズム
+## [累積和](https://qiita.com/drken/items/56a6b68edef8fc605821)
+適切な前処理をしておくことで、配列上の区間の総和を求めるクエリを爆速で処理できるようになる手法
+* [ABC177 C問題](https://atcoder.jp/contests/abc177/editorial/88)
+
+# 数学
 ## [包除原理](https://mathtrain.jp/hojo)
 集合の要素数の数え上げに関する基本的な公式  
 * [ABC178 C問題](https://atcoder.jp/contests/abc178/editorial/104)
