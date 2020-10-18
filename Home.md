@@ -2,6 +2,9 @@
 どこまでなら間に合うのか
 
 # アルゴリズム
+## [約数列挙]
+* [ABC180 C問題](https://atcoder.jp/contests/abc180/editorial/181)
+
 ## [累積和](https://qiita.com/drken/items/56a6b68edef8fc605821)
 適切な前処理をしておくことで、配列上の区間の総和を求めるクエリを爆速で処理できるようになる手法
 * [ABC177 C問題](https://atcoder.jp/contests/abc177/editorial/88)
