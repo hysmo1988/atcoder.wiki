@@ -13,3 +13,7 @@
 ## [包除原理](https://mathtrain.jp/hojo)
 集合の要素数の数え上げに関する基本的な公式  
 * [ABC178 C問題](https://atcoder.jp/contests/abc178/editorial/104)
+
+## 距離
+マンハッタン距離、ユークリッド距離、チェビシェフ距離  
+* [ABC180 B問題](https://atcoder.jp/contests/abc180/editorial/180)
