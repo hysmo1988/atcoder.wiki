@@ -15,5 +15,17 @@
 * [ABC178 C問題](https://atcoder.jp/contests/abc178/editorial/104)
 
 ## 距離
-マンハッタン距離、ユークリッド距離、チェビシェフ距離  
+マンハッタン距離    
+![マンハッタン距離](https://latex.codecogs.com/gif.latex?\left&space;|x_{1}&space;\right&space;|&space;&plus;&space;\cdot&space;\cdot&space;\cdot&space;&plus;&space;\left&space;|x_{N}&space;\right&space;|)  
 * [ABC180 B問題](https://atcoder.jp/contests/abc180/editorial/180)
+  
+ユークリッド距離  
+![ユークリッド距離](https://latex.codecogs.com/gif.latex?\sqrt{&space;\left&space;|x_{1}&space;\right&space;|^{2}&space;&plus;&space;\cdot&space;\cdot&space;\cdot&space;&plus;&space;\left&space;|x_{N}&space;\right&space;|^{2}&space;})  
+* [ABC180 B問題](https://atcoder.jp/contests/abc180/editorial/180)
+* [ABC174 B問題](https://atcoder.jp/contests/abc174/tasks/abc174_b)
+  
+チェビシェフ距離  
+![チェビシェフ距離](https://latex.codecogs.com/gif.latex?max(\left&space;|x_{1}&space;\right&space;|&space;,&space;\cdot&space;\cdot&space;\cdot&space;,&space;\left&space;|x_{N}&space;\right&space;|))  
+* [ABC180 B問題](https://atcoder.jp/contests/abc180/editorial/180)
+
+
