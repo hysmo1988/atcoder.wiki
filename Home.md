@@ -14,6 +14,9 @@
 集合の要素数の数え上げに関する基本的な公式  
 * [ABC178 C問題](https://atcoder.jp/contests/abc178/editorial/104)
 
+## コラッツ予想(3n + 1 問題)
+* [ABC116 B問題](https://img.atcoder.jp/abc116/editorial.pdf)
+
 ## 距離
 マンハッタン距離    
 ![マンハッタン距離](https://latex.codecogs.com/gif.latex?\left&space;|x_{1}&space;\right&space;|&space;&plus;&space;\cdot&space;\cdot&space;\cdot&space;&plus;&space;\left&space;|x_{N}&space;\right&space;|)  
